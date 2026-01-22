@@ -26,7 +26,7 @@ function PLUGIN:PostInstall(ctx)
     end
 
     -- Verify installation works
-    local testResult = os.execute(destFile .. " --version > /dev/null 2>&1")
+    local testResult = os.execute(destFile .. " version > /dev/null 2>&1")
     if testResult ~= 0 then
         error(PLUGIN.name .. " installation appears to be broken")
     end
